@@ -31,7 +31,7 @@ dependencies:
   flutter:
     sdk: flutter
   sensors_plus: ^4.0.0
-  path_provider: ^2.0.0
+  path_provider: ^2.1.2
   csv: ^5.0.0
 
   # The following adds the Cupertino Icons font to your application.
