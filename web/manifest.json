@@ -1,6 +1,11 @@
 {
+<<<<<<< HEAD
     "name": "sensor_logger",
     "short_name": "sensor_logger",
+=======
+    "name": "sensor_logger2",
+    "short_name": "sensor_logger2",
+>>>>>>> main
     "start_url": ".",
     "display": "standalone",
     "background_color": "#0175C2",

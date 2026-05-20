@@ -8,7 +8,11 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
 
+<<<<<<< HEAD
 import 'package:sensor_logger/main.dart';
+=======
+import 'package:sensor_logger2/main.dart';
+>>>>>>> main
 
 void main() {
   testWidgets('Counter increments smoke test', (WidgetTester tester) async {
